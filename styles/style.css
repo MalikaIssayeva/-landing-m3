@@ -691,6 +691,9 @@ body {
     gap: 16px;
     width: 62px;
     height: 10px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
 }
 
 .dot__one {
