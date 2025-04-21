@@ -217,14 +217,13 @@ body {
 }
 
 .hero__content {
-    width: 624px;
-    height: 336px;
-    box-sizing: border-box;
     display: flex;
     flex-direction: column;
     align-items: flex-start;
     padding: 0px;
     gap: 48px;
+    width: 624px;
+    height: 336px;
     z-index: 2;
 }
 
@@ -235,28 +234,25 @@ body {
     padding: 0px;
     gap: 24px;
     width: 624px;
-    height: 228px;
+    height: 228px;    
 }
 
-.heading__text {
+.header__support h1 {
     width: 768px;
     min-width: 768px;
     height: 144px;
     font-family: 'Inter', sans-serif;
     font-style: normal;
-    background-color: transparent; 
-    position: relative;
     font-weight: 600;
     font-size: 60px;
     line-height: 72px;
     letter-spacing: -0.02em;
     color: var(--text-color);
-    flex-direction: column;
-    white-space: nowrap;
+    margin: 0;
 }
 
-.supporting__text p {
-    width: 100%;
+.supporting__text {
+    width: 560px;
     max-width: 560px;
     height: 60px;
     font-family: 'Inter', sans-serif;
@@ -264,12 +260,9 @@ body {
     font-weight: 400;
     font-size: 20px;
     line-height: 30px;
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    justify-content: center;
     color: var(--supporting-text);
 } 
+
 
 .action__buttons {
     width: 278px;
