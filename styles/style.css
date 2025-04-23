@@ -700,13 +700,7 @@ body {
     border-radius: 9999px;
 }
 
-.dot__two {
-    width: 10px;
-    height: 10px;
-    background: #9E77ED;
-    border-radius: 9999px;
-}
-
+.dot__two,
 .dot__three {
     width: 10px;
     height: 10px;
