@@ -114,11 +114,16 @@
     }
 
     .testimonial__section {
-        height: auto;
-        width: 100%;
-        margin-bottom: 40%;
+        height: 500px;
+        width: 80%;
+        margin-bottom: 35%;
     }
 
+    .testimonial__section__container{
+        height: auto;
+        width: 100%;
+    }
+    
     .testimonial__section__content {
         flex-direction: column;
         height: auto;
@@ -192,6 +197,8 @@
         display: flex;
         align-items: center;
         justify-content: center;
+        margin: 0;
+        padding: 0;
     }
 
     .blog__content {
@@ -214,7 +221,9 @@
     .post__card__one,
     .post__card__two,
     .post__card__three {
-        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
         height: auto;
         margin: 0;
         padding: 0;
@@ -240,8 +249,10 @@
     }
 
     .faq__section {
-        width: auto;
+        width: 100%;
         height: auto;
+        margin: 0;
+        padding: 0;
     }
 
     .faq__header__container,
@@ -263,7 +274,7 @@
     }
 
     .faq__container {
-        width: auto;
+        width: 100%;
         height: auto;
     }
 
