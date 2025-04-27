@@ -1198,6 +1198,7 @@
     text-align: center;
     letter-spacing: -0.02em;
     color: var(--text-color);
+    padding: 0;
 }
 
 .faq__text {
@@ -1210,6 +1211,7 @@
     line-height: 30px;
     text-align: center;
     color: var(--supporting-text);
+    padding: 0;
 }
 
 .faq__container {
