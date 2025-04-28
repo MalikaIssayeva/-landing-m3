@@ -1,15 +1,9 @@
 @media (min-width: 375px) and (max-width: 599px) {
 
     body {
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        padding: 0px;
-        isolation: isolate;
-        position: relative;
-        width: 375px;
-        height: 7432px;
+        padding: 0;
         margin: 0;
+        overflow-x: hidden;
     }
 
     .header {
@@ -124,35 +118,35 @@
 
     .hero__content {
         width: 100%;
-        max-width: 375px;
         height: auto;
         display: flex;
         align-items: center;
-        text-align: start;
-        padding-left: 20px;
-        gap: 24px;
+        text-align: center;
     }
 
     .header__support {
         width: 100%;
         height: auto;
         align-items: center;
-        gap: 16px;
     }
 
-    .heading__text {
+    .header__support h1 {
         width: 100%;
-        min-width: auto;
         height: auto;
         font-size: 36px;
         line-height: 44px;
         white-space: normal;
+        text-align: center;
+        margin: 0;
+        padding: 0;
     }
 
-    .supporting__text p {
+    .supporting__text {
         max-width: 100%;
         height: auto;
-        text-align: start;
+        text-align: center;
+        word-break: normal;
+        margin: 0;
     }
 
     .action__buttons {
@@ -195,8 +189,11 @@
 
     .features__section {
         height: auto;
-        padding: 48px 0;
-        gap: 32px;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin: 0;
     }
 
     .features__header__container {
@@ -218,7 +215,6 @@
         text-align: start;
     }
 
-    .features__heading__subheading,
     .subheading,
     .heading,
     .features__supporting__text {
@@ -242,8 +238,6 @@
     .features__container {
         width: 100%;
         height: auto;
-        padding: 0 16px;
-        gap: 32px;
     }
 
     .features__content {
@@ -295,40 +289,50 @@
         height: auto;
         gap: 24px;
         display: flex;
-        justify-content: center;
-        align-items: center;
-        text-align: start;
+        flex-direction: column;
+        align-items: flex-start;
     }
 
-    .quote__stars {
-        width: 100%;
+    .stars,
+    .quote,
+    .text__and__supporting,
+    .name,
+    .text__and__supporting p {
+        width: 95%;
         height: auto;
-        gap: 16px;
     }
 
-    .quote {
+    .stars {
+        gap: 4px;
+        width: 116px;
+        height: 20px;
+        padding-left: 20px;
+    }
+    
+    .quote__text {
         width: 295px;
-        height: 160px;
         font-size: 24px;
         line-height: 32px;
-        padding: 20px;
+        padding-left: 20px;
+        white-space: normal;
+        margin: 0;  
     }
 
     .text__and__supporting {
-        display: flex;
-        flex-direction: column;
-        align-items: flex-start;
+        flex-direction: column;;
         padding: 0px;
+        padding-left: 20px;
         gap: 4px;    
         width: 295px;
     }
-
+    
     .pagination__dot {
         display: flex;
         flex-direction: row;
         justify-content: center;
         align-items: center;
         padding: 0px;
+        padding-left: 20px;
         gap: 16px;
         width: 62px;
         height: 10px;
@@ -590,9 +594,10 @@
         align-items: center;
         padding: 48px 0px;
         gap: 48px;
-        width: 375px;
+        width: 100%;
         height: 200px;
         box-sizing: border-box;
+        margin: 0;
     }
 
     .footer__container {

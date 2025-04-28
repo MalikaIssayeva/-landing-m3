@@ -339,19 +339,14 @@
         height: auto;
     }
 
-    .footer {
+    .footer,
+    .footer__container,
+    .footer__content {
         height: auto;
         width: 100%;
-    }
-
-    .footer__container {
-        width: 100%;
-        height: auto;
     }
 
     .footer__content {
-        width: 100%;
-        height: auto;
         justify-content: center;
         gap: 16px;
     }
