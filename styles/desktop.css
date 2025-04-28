@@ -1703,3 +1703,22 @@
     width: 24px;
     height: 24px;
 }
+
+#scroll-btn {       
+    opacity: 0;   
+    width: 60px;
+    height: 60px;
+    color: #fff;
+    background-color: #7F56D9;
+    position: fixed;
+    bottom: 15%;
+    right: 24%; 
+    border: none;
+    border-radius: 50%; 
+    font: bold 26px monospace;       
+    transition: opacity 0.5s, transform 0.5s;
+}
+#scroll-btn.show {      
+    opacity: 1;  
+    transition: opacity 1s, transform 1s;     
+}

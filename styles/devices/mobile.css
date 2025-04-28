@@ -603,5 +603,13 @@
         width: 100%;
         justify-content: center;
     }
+
+    #scroll-btn {
+        width: 45px;            
+        height: 45px;
+        font-size: 20px;        
+        bottom: 10%;           
+        right: 10%;             
+    }
 }
 
