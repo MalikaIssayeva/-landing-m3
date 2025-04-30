@@ -22,3 +22,4 @@ const ScrollWindow = function() {
 
 scrollBtn.addEventListener("click", ScrollWindow);
 
+const burger = document.querySelector()

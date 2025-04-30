@@ -65,13 +65,10 @@
         margin-left: auto;
     }
 
-    .burger-icon span {
-        display: block;
+    .burger__line {
         width: 100%;
-        height: 2px;
-        background-color: var(--text-color);
-        transition: all 0.3s ease;
-        transform-origin: center;
+        height: 3px;
+        background-color: black;
     }
 
     .header__list.active {
