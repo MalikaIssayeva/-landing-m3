@@ -1718,6 +1718,7 @@
     font: bold 26px monospace;       
     transition: opacity 0.5s, transform 0.5s;
 }
+
 #scroll-btn.show {      
     opacity: 1;  
     transition: opacity 1s, transform 1s;     
