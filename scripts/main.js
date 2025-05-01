@@ -145,5 +145,50 @@ document.addEventListener('DOMContentLoaded', function() {
     });
   });
 
+// Common functions
+function formatDuration(days) {
+    if (days < 7) {
+        return `${days} day${days > 1 ? 's' : ''}`;
+    } else if (days < 30) {
+        const weeks = Math.floor(days / 7);
+        return `${weeks} week${weeks > 1 ? 's' : ''}`;
+    } else {
+        const months = Math.floor(days / 30);
+        return `${months} month${months > 1 ? 's' : ''}`;
+    }
+}
 
+function createProjectCard(project) {
+    const durationText = formatDuration(project.meta.duration_days);
+    
+    return `
+        <div class="project__card" data-tag="${project.tag.toLowerCase()}">
+            <div class="project__image">
+                <img src="${project.image}" alt="${project.title}">
+                <span class="project__tag">${project.tag}</span>
+            </div>
+            <div class="project__info">
+                <h3>${project.title}</h3>
+                <p>${project.description}</p>
+                <div class="project__meta">
+                    <span>${durationText}</span>
+                    <span>${project.created_at}</span>
+                </div>
+            </div>
+        </div>
+    `;
+}
 
+// For index.html - Display 3 random projects
+if (document.getElementById('projects')) {
+    fetch('assets/projects.json')
+        .then(response => response.json())
+        .then(projects => {
+            const shuffled = [...projects].sort(() => 0.5 - Math.random());
+            const selectedProjects = shuffled.slice(0, 3);
+            
+            const projectsContainer = document.querySelector('#projects .blog__content');
+            projectsContainer.innerHTML = selectedProjects.map(createProjectCard).join('');
+        })
+        .catch(error => console.error('Error loading projects:', error));
+}

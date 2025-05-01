@@ -42,7 +42,6 @@
     </header>
     <main>
         <section id="blog__section" class="blog__section">
-
             <div class="blog__header__container">
                 <div class="blog__header__content">
                     <div class="blog__text">
@@ -59,13 +58,13 @@
                 <div class="tabs__sort">
                     <div class="horizontal__tabs">
                         <div class="tabs">
-                            <div class="tab__button__base1">
+                            <div class="tab__button__base1 active" data-filter="all">
                                 <p>View all</p>
                             </div>
-                            <div class="tab__button__base2">
+                            <div class="tab__button__base2" data-filter="website">
                                 <p>Websites</p>
                             </div>
-                            <div class="tab__button__base3">
+                            <div class="tab__button__base3" data-filter="application">
                                 <p>Applications</p>
                             </div>
                         </div>
@@ -90,6 +89,71 @@
         </div>
     </footer>
     <script src="scripts/main.js" defer></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Проверяем, что мы именно на странице blog.html
+            if (!document.querySelector('#blog__section')) return;
+            
+            // Функция для форматирования длительности
+            function formatDuration(days) {
+                if (days < 7) return `${days} day${days > 1 ? 's' : ''}`;
+                if (days < 30) return `${Math.floor(days/7)} week${days > 14 ? 's' : ''}`;
+                return `${Math.floor(days/30)} month${days > 60 ? 's' : ''}`;
+            }
+        
+            // Загружаем проекты
+            fetch('../assets/projects.json')
+                .then(response => {
+                    if (!response.ok) throw new Error('Network error');
+                    return response.json();
+                })
+                .then(projects => {
+                    const container = document.querySelector('.blog__content');
+                    const tabs = document.querySelectorAll('[data-filter]');
+                    
+                    // Функция отображения проектов
+                    function showProjects(filter = 'all') {
+                        let filtered = projects;
+                        if (filter === 'website') filtered = projects.filter(p => p.tag === 'Website');
+                        if (filter === 'application') filtered = projects.filter(p => p.tag === 'Application');
+                        
+                        container.innerHTML = filtered.map(project => `
+                            <div class="project__card">
+                                <div class="project__image">
+                                    <img src="../${project.image}" alt="${project.title}">
+                                    <span class="project__tag">${project.tag}</span>
+                                </div>
+                                <div class="project__info">
+                                    <h3>${project.title}</h3>
+                                    <p>${project.description}</p>
+                                    <div class="project__meta">
+                                        <span>${formatDuration(project.meta.duration_days)}</span>
+                                        <span>${project.created_at}</span>
+                                    </div>
+                                </div>
+                            </div>
+                        `).join('');
+                    }
+                    
+                    // Инициализация
+                    showProjects();
+                    
+                    // Обработчики фильтров
+                    tabs.forEach(tab => {
+                        tab.addEventListener('click', () => {
+                            tabs.forEach(t => t.classList.remove('active'));
+                            tab.classList.add('active');
+                            showProjects(tab.dataset.filter);
+                        });
+                    });
+                })
+                .catch(error => {
+                    console.error('Error:', error);
+                    document.querySelector('.blog__content').innerHTML = `
+                        <p class="error">Error loading projects. Please refresh the page.</p>
+                    `;
+                });
+        });
+        </script>
 </body>
 </html>
-

@@ -841,124 +841,72 @@
     height: 48px;
 }
 
-.post__card__one {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    padding: 0px;
-    gap: 20px;
-    width: 384px;
-    height: 464px;
-    box-sizing: border-box;
-    margin: 0 auto;
+.project__card {
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
 }
 
-.post__card__two {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    padding: 0px;
-    gap: 20px;
-    width: 384px;
-    min-width: 320px;
-    height: 464px;
+.project__card:hover {
+    transform: translateY(-5px);
 }
 
-.post__card__three {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    padding: 0px;
-    gap: 20px;
-    width: 384px;
-    min-width: 320px;
-    height: 440px;
+.project__image {
+    position: relative;
+    height: 200px;
+    overflow: hidden;
 }
 
-.postcard__image__one {
-    width: 384px;
-    height: 240px;
-    border-radius: 16px;
+.project__image img {
+    width: 100%;
+    height: 100%;
     object-fit: cover;
-    object-position: center;
+    transition: transform 0.3s ease;
 }
 
-.postcard__image__two {
-    width: 384px;
-    height: 240px;
-    border-radius: 16px;
+.project__card:hover .project__image img {
+    transform: scale(1.05);
 }
 
-.postcard__image__three {
-    width: 384px;
-    height: 240px;
-    border-radius: 16px;
-}
-
-.postcard__content {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    padding: 0px;
-    gap: 24px;
-    width: 384px;
-    height: 180px;
-    box-sizing: border-box;
-    margin: 0 auto;
-}
-
-.postcard__heading__subheading {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    padding: 0px;
-    gap: 8px;
-    width: 384px;
-    height: 116px;
-    box-sizing: border-box;
-    margin: 0 auto;
-}
-
-.postcard__subheading {
-    width: 384px;
-    height: 20px;
-    font-family: 'Inter', sans-serif;
-    font-style: normal;
+.project__tag {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background: #fff;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 12px;
     font-weight: 600;
+}
+
+.project__info {
+    padding: 16px;
+    background: #fff;
+}
+
+.project__info h3 {
+    margin: 0 0 8px;
+    font-size: 18px;
+}
+
+.project__info p {
+    margin: 0 0 12px;
+    color: #666;
     font-size: 14px;
-    line-height: 20px;
-    color: var(--subheading-color);
 }
 
-.postcard__heading__text {
+.project__meta {
     display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    padding: 0px;
-    gap: 8px;
-    width: 384px;
-    height: 88px;
+    justify-content: space-between;
+    font-size: 12px;
+    color: #888;
 }
 
-.postcard__heading__icon {
-    display: flex;
-    flex-direction: row;
-    align-items: flex-start;
-    padding: 0px;
-    gap: 16px;
-    width: 384px;
-    height: 32px;
-}
-
-.one__heading {
-    width: 344px;
-    height: 32px;
-    font-family: 'Inter', sans-serif;
-    font-style: normal;
-    font-weight: 600;
-    font-size: 24px;
-    line-height: 32px;
-    color: var(--text-color);
+.blog__content {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 24px;
 }
 
 .icon__wrap {
@@ -986,145 +934,6 @@
 
 :root:has(#theme-toggle:checked) .light-arrow {
     display: none;
-}
-
-.one__text {
-    width: 384px;
-    height: 48px;
-    font-family: 'Inter', sans-serif;
-    font-style: normal;
-    font-weight: 400;
-    font-size: 16px;
-    line-height: 24px;
-    color: var(--supporting-text);
-}
-
-.avatar__label__group1 {
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    padding: 0px;
-    gap: 8px;
-    width: 195px;
-    height: 40px;
-}
-
-.avatar__label__group2 {
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    padding: 0px;
-    gap: 8px;
-    width: 206px;
-    height: 40px;
-}
-
-.avatar__label__group3 {
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    padding: 0px;
-    gap: 8px;
-    width: 249px;
-    height: 40px;
-}
-
-.avatar__txt1 {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    padding: 0px;
-    width: 195px;
-    height: 40px;
-}
-
-.avatar__txt2 {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    padding: 0px;
-    width: 206px;
-    height: 40px;
-    
-}
-
-.avatar__txt3 {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    padding: 0px;
-    width: 249px;
-    height: 40px;
-}
-
-.first__txt {
-    width: 195px;
-    height: 20px;
-    font-family: 'Inter', sans-serif;
-    font-style: normal;
-    font-weight: 600;
-    font-size: 14px;
-    line-height: 20px;
-    color: var(--supporting-text);
-}
-
-.first__date {
-    width: 82px;
-    height: 20px;
-    font-family: 'Inter', sans-serif;
-    font-style: normal;
-    font-weight: 400;
-    font-size: 14px;
-    line-height: 20px;
-    color: var(--supporting-text);
-}
-
-.second__txt {
-    width: 206px;
-    height: 20px;
-    font-family: 'Inter', sans-serif;
-    font-style: normal;
-    font-weight: 600;
-    font-size: 14px;
-    line-height: 20px;
-    color: var(--supporting-text);
-}
-
-.second__date {
-    width: 81px;
-    height: 20px;
-    font-family: 'Inter', sans-serif;
-    font-style: normal;
-    font-weight: 400;
-    font-size: 14px;
-    line-height: 20px;
-    color: var(--supporting-text);
-}
-
-.third__txt {
-    width: 249px;
-    height: 20px;
-    font-family: 'Inter', sans-serif;
-    font-style: normal;
-    font-weight: 600;
-    font-size: 14px;
-    line-height: 20px;
-    color: var(--supporting-text);
-    text-align: center;
-    white-space: nowrap;
-}
-
-.third__date {
-    width: 83px;
-    height: 20px;
-    font-family: 'Inter', sans-serif;
-    font-style: normal;
-    font-weight: 400;
-    font-size: 14px;
-    line-height: 20px;
-    color: var(--supporting-text);
-    text-align: center;
-    white-space: nowrap;
 }
 
 #view__all__projects {
