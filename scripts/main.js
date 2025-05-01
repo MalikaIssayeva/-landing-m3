@@ -22,4 +22,27 @@ const ScrollWindow = function() {
 
 scrollBtn.addEventListener("click", ScrollWindow);
 
-const burger = document.querySelector()
+const burger = document.querySelector('.burger-icon');
+const lines = document.querySelectorAll('.burger__line');
+const menu = document.querySelector('.header__list');
+const links = document.querySelectorAll('.header__link');
+
+function toggleBurgerMenu() {
+    menu.classList.toggle('active');
+    lines.forEach((line) => line.classList.toggle('active'));
+}
+
+function closeMenu() {
+    menu.classList.remove('active');
+    lines.forEach((line) => line.classList.remove('active'));
+};
+
+function closeMenuOnResize() {
+    if (window.innerWidth > 599) {
+        closeMenu();
+    }
+}
+
+burger.addEventListener('click', toggleBurgerMenu);
+links.forEach(link => link.addEventListener('click', closeMenu));
+window.addEventListener('resize', closeMenuOnResize);

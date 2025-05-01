@@ -1,5 +1,4 @@
 @media (min-width: 375px) and (max-width: 599px) {
-
     body {
         padding: 0;
         margin: 0;
@@ -7,8 +6,6 @@
     }
 
     .header {
-        height: 64px;
-        padding: 0 16px;
         position: sticky;
         top: 0;
         left: 0;
@@ -29,9 +26,9 @@
     }
 
     .header__nav {
-        position: relative;
         display: flex;
         align-items: center;
+        justify-content: center;
     }
     
     .header__list {
@@ -39,8 +36,8 @@
         top: 72px;
         left: 0;
         width: 100%;
-        height: calc(100vh - 72px);
         background-color: var(--header-background);
+        display: flex;
         flex-direction: column;
         align-items: center;
         justify-content: center;
@@ -49,9 +46,10 @@
         transform: translateX(100%);
         transition: transform 0.3s ease;
         z-index: 1000;
-        margin: 0;
+        margin: 0 auto;
+        box-sizing: border-box;
         list-style: none;
-        display: none;
+        cursor: pointer;
     }
 
     .burger-icon {
@@ -73,7 +71,6 @@
 
     .header__list.active {
         transform: translateX(0);
-        display: flex;
     }
 
     .header__link {
@@ -93,6 +90,7 @@
         height: 2px;
         background-color: var(--text-color);
         transition: width 0.3s ease;
+        box-sizing: border-box;
     }
 
     .header__icon {
