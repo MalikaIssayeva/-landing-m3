@@ -176,6 +176,36 @@
         object-position: center;
     }
 
+    .slide {
+        display: none;
+        width: 100%;
+        height: 100%;
+    }
+
+    .slide.active {
+        display: flex;
+    }
+
+    .testimonial__section__content {
+        position: relative;
+    }
+
+    .pagination__dot {
+        position: absolute;
+        bottom: 64px;
+        left: 64px;
+        z-index: 10;
+    }
+
+    .dot {
+        cursor: pointer;
+        transition: background-color 0.3s;
+    }
+
+    .dot.active {
+        background: #FFFFFF !important;
+    }
+
     .blog__section,
     .blog__header__container,
     .blog__heading__content,
