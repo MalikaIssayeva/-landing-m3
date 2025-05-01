@@ -1,0 +1,36 @@
+html, body {
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --background-color: #ffffff;
+    --header-background: #ffffff;
+    --second-background: #fafafa;
+    --logo-text: rgb(0, 0, 0);
+    --supporting-text: #535862;
+    --text-color: #181D27;
+    --subheading-color: #6941C6;
+    --projects-button: #FFFFFF;
+    --projects-border: 1px solid #D5D7DA;
+    --projects-color: #414651;
+}
+
+:root:has(#theme-toggle:checked) {
+    --background-color: #0C0E12;
+    --header-background: #0C0E12;
+    --second-background: #13161B;
+    --logo-text: #FFFFFF;
+    --supporting-text: #94979C;
+    --text-color: #FFFFFF;
+    --subheading-color: #CECFD2;
+    --projects-button: #13161B;
+    --projects-border: 1px solid #373A41;
+    --projects-color: #FFFFFF;
+}
+
+body {
+    background-color: var(--background-color);
+    color: var(--text-color);
+    transition: background-color 0.3s, color 0.3s;
+}
