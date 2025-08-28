@@ -1,5 +1,3 @@
-Here's a possible `README.md` for your project:
-
 ---
 
 # Landing-M3: Interactive Features
